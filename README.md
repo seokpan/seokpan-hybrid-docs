@@ -2,7 +2,7 @@
 
 이 저장소는 **석판팀 「石나가는 판단」 2차 프로젝트의 공용 문서 저장소**입니다.
 
-[1차 프로젝트](https://github.com/seokpan/seokpan-docs)에서는 팀별 투표로 한 수를 정하는 실시간 오목 서비스를 온프레미스 Kubernetes에 구축했습니다. 2차에서는 같은 서비스를 **Red Hat OpenShift Service on AWS(ROSA)**에 배포하고 온프레미스와 AWS를 연결했습니다.
+[1차 프로젝트](https://github.com/seokpan/seokpan-docs)에서는 팀별 투표로 한 수를 정하는 실시간 오목 서비스를 온프레미스 Kubernetes에 구축했습니다. 2차에서는 같은 서비스를 **Red Hat OpenShift Service on AWS**(ROSA)에 배포하고 온프레미스와 AWS를 연결했습니다.
 
 새 테스트 DB를 사용해 ROSA에서 게임 상태 조회와 투표를 확인했습니다. 온프레미스 백업 서버에서 WireGuard VPN을 거쳐 Amazon RDS에 접속했고, 별도 격리 환경에서 복구 절차 일부를 시험했습니다. [기존 데이터 이관과 운영 서비스 전환은 시험 범위에서 제외했습니다.](execution/B_FINAL_SCOPE_DISPOSITION_20261021.md)
 
@@ -121,7 +121,7 @@
 
 - **설계와 그림** — [그림 제작 계획](architecture/DIAGRAM_PLAN.md) · [검토 이력](architecture/REVIEW_RECORD.md) · [제작 검증](architecture/PRODUCTION_REVIEW.md) · [복구 목표 개정](https://github.com/seokpan/seokpan-hybrid-docs/pull/30)
 - **초기 문서 등록** — [설계와 구성도](https://github.com/seokpan/seokpan-hybrid-docs/pull/3) · [실행과 검증](https://github.com/seokpan/seokpan-hybrid-docs/pull/5) · [발표 준비](https://github.com/seokpan/seokpan-hybrid-docs/pull/7) · [발표 준비 이슈](https://github.com/seokpan/seokpan-hybrid-docs/issues/6)
-- **ROSA 담당자 기록** — [개인 작업표](https://github.com/seokpan/seokpan-hybrid-docs/issues/21)의 81개 항목 중 41개를 기존 완료 기준에 따라 확인했습니다. 나머지 40개는 미수행 종료 13개, 종료 범위 제외 18개, 다른 담당자 범위 9개로 구분했습니다. 이 집계는 담당자 개인의 작업 기록입니다. [항목별 판정](execution/B_FINAL_SCOPE_DISPOSITION_20261021.md) · [체크 항목 대조](execution/TJUNG03_CHECKBOX_RECONCILIATION_20261021.md)
+- **ROSA 종료 기록** — [담당자 작업표](https://github.com/seokpan/seokpan-hybrid-docs/issues/21) · [항목별 판정](execution/B_FINAL_SCOPE_DISPOSITION_20261021.md) · [체크 항목 대조](execution/TJUNG03_CHECKBOX_RECONCILIATION_20261021.md)
 - **기록 정리 이력** — [체크 항목 정리 전 README](https://github.com/seokpan/seokpan-hybrid-docs/blob/2de414c618a465f0d94860f4b92f4fb7ac777b7a/README.md) · [저장소 대조](execution/TJUNG03_FULL_REPOSITORY_AUDIT_20261021.md) · [종료 기록 대조](execution/B_GITHUB_FINAL_RECORD_AUDIT_20261021.md) · [최종 반영 PR](https://github.com/seokpan/seokpan-hybrid-docs/pull/140)
 
 </details>
